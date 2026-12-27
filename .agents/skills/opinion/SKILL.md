@@ -2,7 +2,7 @@
 name: opinion
 description: Turn an Opinion inbox topic into researched notes, a BBtn English essay, a RSoW Czech essay, and illustration ideas, then insert approved essays into the final newsletter issue.
 created: 2026-12-27T16:30
-modified: 2026-12-27T18:00
+modified: 2026-12-27T18:01
 ---
 
 # Newsletter Opinion
