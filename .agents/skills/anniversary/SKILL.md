@@ -2,7 +2,7 @@
 name: anniversary
 description: Compose the RSoW or BBtn closing community and signature section of the newsletter, placed after the linkodrome and before the events.
 created: 2026-12-27T16:30
-modified: 2026-12-27T17:57
+modified: 2026-12-27T18:22
 ---
 
 # Newsletter Closing Note
