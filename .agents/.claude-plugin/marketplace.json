@@ -1,5 +1,6 @@
 {
   "name": "newsletter-local",
+  "description": "Skills for composing the Řekni si o web and Better Button newsletters from Obsidian notes.",
   "owner": { "name": "Martin Kopta" },
   "plugins": [
     { "name": "nl", "source": "./", "description": "Newsletter Composer skills from the vault's .agents." }
