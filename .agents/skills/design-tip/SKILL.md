@@ -146,7 +146,7 @@ If the source image is missing, omit the image line:
 {{Result of applying the tip}}
 ```
 
-Older BBtn examples in `.agents/resources/examples/bbtn/` may use the heading `From The Designer`. Treat them as historical style references only. New BBtn working and final outputs use `Designer’s Tip`.
+Older BBtn examples in `../../resources/examples/bbtn/` may use the heading `From The Designer`. Treat them as historical style references only. New BBtn working and final outputs use `Designer’s Tip`.
 
 If the source image is missing, omit the image line:
 
@@ -189,4 +189,4 @@ When converting the edited working section into the final issue newsletter:
 
 ## Style Reference
 
-Use `reference/rsow-design-tip-examples.md` for compact Czech examples extracted from `.agents/resources/examples/rsow/`. Treat `.agents/resources/examples/` as the canonical source if more examples are needed. For BBtn, translate the same structure into natural English under `## Designer’s Tip`.
+Use `reference/rsow-design-tip-examples.md` for compact Czech examples extracted from `../../resources/examples/rsow/`. Treat `../../resources/examples/` as the canonical source if more examples are needed. For BBtn, translate the same structure into natural English under `## Designer’s Tip`.

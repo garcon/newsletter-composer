@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Writes the servers from .agents/mcp/servers.json into the project config of each client.
-// Only the listed servers are changed; other servers and settings are kept.
+// Only the listed servers are changed; other servers and settings are kept. Extra keys
+// of a listed server stay, and a server removed from servers.json has to be deleted by hand.
 // Output is machine specific (Windows needs "cmd /c npx"), so run it on every device.
 // Usage: node .agents/run/sync-mcp.js [--dry-run]
 "use strict";

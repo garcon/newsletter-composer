@@ -102,7 +102,7 @@ The `{{Kde se potkáme}}` or `{{Where we'll meet}}` placeholder represents the p
 ## Paragraph Style
 
 - Write one concise paragraph.
-- Match the style of event paragraphs in `.agents/resources/examples/`.
+- Match the style of event paragraphs in `../../resources/examples/`.
 - Mention relative days when natural: today, tomorrow, on Wednesday, ve středu, zítra.
 - Link event names or the most descriptive phrase.
 - End with a link to the full event overview when useful.
@@ -145,4 +145,4 @@ When converting the working output into the final issue newsletter:
 
 ## Style Reference
 
-Use `reference/events-examples.md` for compact examples extracted from `.agents/resources/examples/rsow/` and `.agents/resources/examples/bbtn/`. Treat `.agents/resources/examples/` as the canonical source if more examples are needed.
+Use `reference/events-examples.md` for compact examples extracted from `../../resources/examples/rsow/` and `../../resources/examples/bbtn/`. Treat `../../resources/examples/` as the canonical source if more examples are needed.

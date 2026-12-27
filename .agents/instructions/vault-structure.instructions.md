@@ -62,4 +62,4 @@ Files may also be stored directly in `00 Inbox`. If a directly stored file has n
 - Issue templates normally come from `99 Service/Templates/`.
 - RSoW template: `99 Service/Templates/RSoW Template.md`.
 - BBtn template: `99 Service/Templates/BBtn Template.md`.
-- If a vault template is missing, use the bundled templates in `.agents/resources/templates/`.
+- If a vault template is missing, use the bundled templates in `../resources/templates/`.

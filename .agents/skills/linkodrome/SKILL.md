@@ -141,4 +141,4 @@ Final item example:
 
 ## Style Reference
 
-Use `reference/linkodrome-examples.md` for compact examples extracted from `.agents/resources/examples/rsow/` and `.agents/resources/examples/bbtn/`. Treat `.agents/resources/examples/` as the canonical source if more examples are needed.
+Use `reference/linkodrome-examples.md` for compact examples extracted from `../../resources/examples/rsow/` and `../../resources/examples/bbtn/`. Treat `../../resources/examples/` as the canonical source if more examples are needed.

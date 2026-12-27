@@ -136,4 +136,4 @@ Final item example:
 
 ## Style Reference
 
-Use `reference/rsow-in-a-nutshell-examples.md` for compact examples extracted from `.agents/resources/examples/rsow/`. Treat `.agents/resources/examples/` as the canonical source if more examples are needed.
+Use `reference/rsow-in-a-nutshell-examples.md` for compact examples extracted from `../../resources/examples/rsow/`. Treat `../../resources/examples/` as the canonical source if more examples are needed.

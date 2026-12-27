@@ -130,4 +130,4 @@ When converting the working output into the final issue newsletter:
 
 ## Style Reference
 
-Use `reference/anniversary-examples.md` for compact examples extracted from `.agents/resources/examples/rsow/` and `.agents/resources/examples/bbtn/` only as historical guidance. For the new default layout, prefer the closing-note voice defined above.
+Use `reference/anniversary-examples.md` for compact examples extracted from `../../resources/examples/rsow/` and `../../resources/examples/bbtn/` only as historical guidance. For the new default layout, prefer the closing-note voice defined above.

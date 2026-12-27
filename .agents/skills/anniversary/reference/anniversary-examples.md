@@ -4,7 +4,7 @@ modified: 2026-12-27T16:41
 ---
 # Anniversary Examples
 
-These examples were extracted from `.agents/resources/examples/rsow/` and `.agents/resources/examples/bbtn/` to keep the `anniversary` skill self-contained. The canonical source remains `.agents/resources/examples/`.
+These examples were extracted from `../../../resources/examples/rsow/` and `../../../resources/examples/bbtn/` to keep the `anniversary` skill self-contained. The canonical source remains `../../../resources/examples/`.
 
 ## RSoW
 

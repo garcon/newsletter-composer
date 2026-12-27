@@ -38,7 +38,7 @@ dv.table(
 );
 ```
 
-*Obsidian with the Dataview plugin renders the table; elsewhere you see its source. “Files” includes notes, “Folders” counts subfolders at any depth, and hidden folders such as `.agents/` are not counted.*
+*Obsidian with the Dataview plugin and its JavaScript queries enabled renders the table; elsewhere you see its source. “Files” includes notes, “Folders” counts subfolders at any depth, and hidden folders such as `.agents/` are not counted.*
 
 The repository holds only the AI assistant setup of the vault. Notes, drafts, published issues and Obsidian settings are not versioned; they are synchronised between devices by OneDrive or Remotely Save.
 
@@ -125,7 +125,7 @@ The generated configs depend on the operating system (Windows uses `cmd /c npx`)
 - Commit after the file synchronisation has finished. On a second device, run `git fetch` and check the diff first.
 - The repository is public: never commit keys, tokens, personal data of other people or unpublished drafts.
 
-`.agents/` is also a Claude Code plugin (`.claude-plugin/`) for use outside this vault. Do not install it here, the skills would appear twice.
+`.agents/` is also a Claude Code plugin (`.claude-plugin/`) for use outside this vault: load it from a checkout with `claude --plugin-dir ./.agents`. It no longer installs from the repository root and ships no MCP config. Do not install it here, the skills would appear twice.
 
 ## Troubleshooting
 

@@ -41,6 +41,8 @@ Skills are in `.agents/skills/<name>/SKILL.md`. Assistants without native discov
 
 Read the ones that match the task, from `.agents/instructions/`: [vault-structure](.agents/instructions/vault-structure.instructions.md), [newsletter-context](.agents/instructions/newsletter-context.instructions.md), [section-map](.agents/instructions/section-map.instructions.md), [publication-date](.agents/instructions/publication-date.instructions.md), [approval-workflow](.agents/instructions/approval-workflow.instructions.md), [ai-instructions](.agents/instructions/ai-instructions.instructions.md) (changing skills, instructions or MCP).
 
+For translating an issue from Czech into British English, read [translation-rules](.agents/resources/translation-rules.md).
+
 ## Tools
 
 In this vault use the MCP server `obsidian-newsletter`. Do **not** use a global server named `obsidian`: it points to a different vault.
