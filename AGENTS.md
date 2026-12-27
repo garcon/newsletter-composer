@@ -1,6 +1,6 @@
 ---
 created: 2026-09-23T19:20
-modified: 2026-12-27T20:00
+modified: 2026-12-27T16:45
 ---
 # Newsletter vault
 

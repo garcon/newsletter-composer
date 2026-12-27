@@ -2,7 +2,7 @@
 name: articles
 description: Compose the RSoW Vyšlo na ŘSoW or BBtn Published on BBtn section by listing articles published on the relevant site since the previous newsletter and summarizing them in the Linkodrom/Linkodrome style without inline headings or author mentions.
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:31
+modified: 2026-12-27T16:41
 ---
 
 # Newsletter Articles
@@ -40,7 +40,7 @@ If the publication range cannot be identified from local files, inspect the webs
 Preferred sources for determining the publication range and article list:
 
 1. Current and previous issue folder note front matter, especially `published`.
-2. Local exports such as `resources/examples/*/posts.csv` or inbox CSV files.
+2. Local exports such as `.agents/resources/examples/*/posts.csv` or inbox CSV files.
 3. Site RSS feeds, archive pages, or article indexes.
 4. Direct website inspection or web search.
 
@@ -181,4 +181,4 @@ Final examples:
 
 ## Style Reference
 
-Use `reference/articles-examples.md` for compact examples extracted from `resources/examples/rsow/` and `resources/examples/bbtn/`. Treat `resources/examples/` as the canonical source if more examples are needed.
+Use `reference/articles-examples.md` for compact examples extracted from `.agents/resources/examples/rsow/` and `.agents/resources/examples/bbtn/`. Treat `.agents/resources/examples/` as the canonical source if more examples are needed.

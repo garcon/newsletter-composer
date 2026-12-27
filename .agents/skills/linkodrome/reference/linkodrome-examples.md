@@ -1,6 +1,10 @@
+---
+created: 2026-12-27T16:30
+modified: 2026-12-27T16:41
+---
 # Linkodrome Examples
 
-These examples were extracted from `resources/examples/rsow/` and `resources/examples/bbtn/` to keep the `04-linkodrome` skill self-contained. The canonical source remains `resources/examples/`.
+These examples were extracted from `.agents/resources/examples/rsow/` and `.agents/resources/examples/bbtn/` to keep the `linkodrome` skill self-contained. The canonical source remains `.agents/resources/examples/`.
 
 ## RSoW Linkodrom
 

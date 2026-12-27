@@ -5,4 +5,4 @@ description: Turn an Opinion inbox topic into researched notes, a BBtn English e
 
 # Shared instructions
 
-Read and follow [.agents/skills/opinion/SKILL.md](../../../.agents/skills/opinion/SKILL.md) before performing this workflow. Paths inside the shared skill are relative to the vault root. Maintain the procedure only in that shared file.
+Read and follow [.agents/skills/opinion/SKILL.md](../../../.agents/skills/opinion/SKILL.md) before performing this workflow. Relative links in the shared skill resolve from its folder; vault paths such as `01-drafts/` start at the vault root. Maintain the procedure only in that shared file.

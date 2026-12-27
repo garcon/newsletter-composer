@@ -21,7 +21,10 @@ const read = file => {
   return fs.existsSync(full) ? fs.readFileSync(full, "utf8").replace(/^\uFEFF/, "") : "";
 };
 
-function save(file, text) {
+const pending = [];
+const save = (file, text) => pending.push([file, text]);
+
+function flush(file, text) {
   if (read(file) === text) return console.log(`unchanged: ${file}`);
   console.log(`${dryRun ? "would write" : "written"}: ${file}`);
   if (dryRun) return;
@@ -30,9 +33,15 @@ function save(file, text) {
 }
 
 function syncJson(file, key, entry) {
-  const data = JSON.parse(read(file) || "{}");
+  let data;
+  try {
+    data = JSON.parse(read(file) || "{}");
+  } catch (error) {
+    console.error(`Error: ${file} is not plain JSON (${error.message}). Nothing was written.`);
+    process.exit(1);
+  }
   data[key] = data[key] || {};
-  for (const [name, server] of Object.entries(servers)) data[key][name] = entry(launch(server));
+  for (const [name, server] of Object.entries(servers)) data[key][name] = { ...data[key][name], ...entry(launch(server)) };
   save(file, `${JSON.stringify(data, null, 2)}\n`);
 }
 
@@ -45,8 +54,8 @@ syncJson("opencode.json", "mcp", s => ({ type: "local", command: [s.command, ...
 
 // Codex: replace only the [mcp_servers.<name>] tables of the listed servers.
 const isOwnTable = line => {
-  const match = line.match(/^\s*\[mcp_servers\.("?)([^".\]]+)\1\]\s*$/);
-  return Boolean(match && servers[match[2]]);
+  const match = line.match(/^\s*\[mcp_servers\.("?)([^".\]]+)\1\]\s*(#.*)?$/);
+  return Boolean(match && Object.hasOwn(servers, match[2]));
 };
 let skipping = false;
 const kept = read(".codex/config.toml").split(/\r?\n/).filter(line => {
@@ -59,3 +68,5 @@ const tables = Object.entries(servers).map(([name, server]) => {
 });
 const head = kept.join("\n").trim();
 save(".codex/config.toml", `${head ? `${head}\n\n` : ""}${tables.join("\n")}`);
+// Write only after every input has been read without errors.
+for (const [file, text] of pending) flush(file, text);

@@ -2,7 +2,7 @@
 name: vault-structure
 description: Check, initialize, or repair the expected Obsidian vault structure for the RSoW and Better Button newsletter workflow, including top-level folders, inbox section folders, service template folders, and non-destructive folder notes.
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:31
+modified: 2026-12-27T16:41
 ---
 
 # Newsletter Vault Structure
@@ -88,8 +88,8 @@ If the user asks to create or repair a specific issue:
 
 Use the vault service template when available. If the service template is missing, use the bundled template:
 
-- `../00-basic-structure/rsow-template.md`
-- `../00-basic-structure/bbtn-template.md`
+- `../../resources/templates/rsow-template.md`
+- `../../resources/templates/bbtn-template.md`
 
 When creating an issue folder note for the first time, copy the issue `TEMPLATE.md` content into it unless the user asks for an empty folder note.
 

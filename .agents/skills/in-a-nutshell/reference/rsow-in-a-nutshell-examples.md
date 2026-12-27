@@ -1,6 +1,10 @@
+---
+created: 2026-12-27T16:30
+modified: 2026-12-27T16:41
+---
 # RSoW In a Nutshell Examples
 
-These examples were extracted from `resources/examples/rsow/` to keep the `01-in-a-nutshell` skill self-contained. The canonical source remains `resources/examples/`.
+These examples were extracted from `.agents/resources/examples/rsow/` to keep the `in-a-nutshell` skill self-contained. The canonical source remains `.agents/resources/examples/`.
 
 ## RSoW 100
 

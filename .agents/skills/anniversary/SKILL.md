@@ -2,7 +2,7 @@
 name: anniversary
 description: Compose the RSoW or BBtn closing community and signature paragraph that ends the newsletter after the main sections.
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:31
+modified: 2026-12-27T16:41
 ---
 
 # Newsletter Closing Note
@@ -130,4 +130,4 @@ When converting the working output into the final issue newsletter:
 
 ## Style Reference
 
-Use `reference/anniversary-examples.md` for compact examples extracted from `resources/examples/rsow/` and `resources/examples/bbtn/` only as historical guidance. For the new default layout, prefer the closing-note voice defined above.
+Use `reference/anniversary-examples.md` for compact examples extracted from `.agents/resources/examples/rsow/` and `.agents/resources/examples/bbtn/` only as historical guidance. For the new default layout, prefer the closing-note voice defined above.

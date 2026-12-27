@@ -1,6 +1,6 @@
 ---
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:33
+modified: 2026-12-27T16:41
 ---
 # Vault Structure
 
@@ -15,14 +15,9 @@ The workflow skills taken over from the old plugin still describe the previous l
 
 ## Previous layout (assumed by skills not yet migrated)
 
-created: 2026-12-27T16:30
-modified: 2026-12-27T16:31
----
-# Vault Structure
-
 Use this shared structure for every newsletter skill that reads inbox material, creates issue folders, moves source notes, or writes section folder notes.
 
-### Top-Level Folders
+#### Top-Level Folders
 
 - `00 Inbox` - source notes and inputs for composing newsletters.
 - `01 BBtn` - Better Button issues.
@@ -31,7 +26,7 @@ Use this shared structure for every newsletter skill that reads inbox material, 
 - `04 Resources` - shared resources for all newsletter issues.
 - `99 Service` - templates and operational notes for editors.
 
-### Inbox Folders
+#### Inbox Folders
 
 - `01 In a Nutshell`
 - `02 Designer’s Tip`
@@ -43,7 +38,7 @@ Use this shared structure for every newsletter skill that reads inbox material, 
 
 Files may also be stored directly in `00 Inbox`. If a directly stored file has no clear use, ask the human editor before moving or changing it.
 
-### Issue Folders
+#### Issue Folders
 
 - RSoW issues are stored in `02 RSoW/rsow-###/`.
 - BBtn issues are stored in `01 BBtn/bbtn-###/`.
@@ -55,14 +50,14 @@ Files may also be stored directly in `00 Inbox`. If a directly stored file has n
 - Unused source notes remain in their original location.
 - Never archive or delete source notes unless the human editor explicitly asks for archiving.
 
-### Structure Repair
+#### Structure Repair
 
 - If the vault is empty, create the basic structure without asking; this is non-destructive.
 - If a required folder or folder note is missing, create it when needed; this is non-destructive.
 - If existing structure conflicts with the expected structure in a way that could lose or misplace content, stop and ask the human editor.
 - After creating or repairing structure, summarize what changed.
 
-### Templates
+#### Templates
 
 - Issue templates normally come from `99 Service/Templates/`.
 - RSoW template: `99 Service/Templates/RSoW Template.md`.

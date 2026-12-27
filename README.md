@@ -1,6 +1,6 @@
 ---
 created: 2026-09-01T10:11
-modified: 2026-12-27T20:00
+modified: 2026-12-27T16:45
 ---
 # Running the AI assistant
 
@@ -25,11 +25,14 @@ Needs Git and Node.js.
    git fetch origin
    git reset origin/main
    git branch -u origin/main
+   git checkout -- .gitignore .gitattributes .claude
    ```
-   For a device with no files at all, the same commands followed by `git checkout -- .` restore the tracked files.
+   The last command is required: Remotely Save synchronizes neither `.gitignore`, `.gitattributes` nor `.claude/`. **Without `.gitignore`, `git add -A` would stage the whole vault into a public repository.** Check `git status` before the first commit.
+
+   For a device with no files at all, replace the last command with `git checkout -- .`.
 2. Generate the MCP configs: `node .agents/run/sync-mcp.js`.
 
-Remotely Save does not synchronize `.claude/`; restore it with `node .agents/run/create-claude-adapters.js`.
+The generated configs are specific to the operating system (Windows uses `cmd /c npx`), but OneDrive synchronizes them. On a mix of Windows and macOS or Linux devices, run the generator again after switching. The `obsidian-newsletter` server uses the path `.`, so start the assistant in the vault root.
 
 ## Git and synchronization
 

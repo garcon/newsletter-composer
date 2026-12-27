@@ -1,10 +1,14 @@
+---
+created: 2026-12-27T16:30
+modified: 2026-12-27T16:41
+---
 # Translation Skill: Czech → British English
 
 Description
-- Reusable skill document describing rules and steps for translating Markdown files from Czech (resources\examples\rsow\) into British English and saving results to resources\examples\bbtn\.
+- Reusable skill document describing rules and steps for translating Markdown files from Czech (.agents/resources/examples/rsow/) into British English and saving results to .agents/resources/examples/bbtn/.
 
 Scope
-- Translate all .md files under: resources\examples\rsow\*.md
+- Translate all .md files under: .agents/resources/examples/rsow/*.md
 - Do NOT modify or translate posts.csv, posts.xlsx, or non-markdown files.
 
 Preservation rules
@@ -31,13 +35,13 @@ Global substitutions (apply across all files)
 - "rsow.cz" → "bbtn.io"
 
 Overwrite policy
-- When running the batch translation, overwrite any existing files in resources\examples\bbtn\ unconditionally (user authorized this).
-- Keep original Czech files in resources\examples\rsow\ unchanged.
+- When running the batch translation, ask before overwriting existing files in .agents/resources/examples/bbtn/.
+- Keep original Czech files in .agents/resources/examples/rsow/ unchanged.
 
 Usage / Repeatability
 - To re-run the translation in future, follow these steps:
-  1. Ensure .github/skills/translation-skill.md exists (this file).
-  2. For each .md in resources\examples\rsow\, read YAML and body, translate visible text using these rules, and write output to resources\examples\bbtn\ with the same filename, overwriting.
+  1. Ensure .agents/resources/translation-rules.md exists (this file).
+  2. For each .md in .agents/resources/examples/rsow/, read YAML and body, translate visible text using these rules, and write output to .agents/resources/examples/bbtn/ with the same filename; ask before overwriting.
   3. Validate results for YAML integrity and that code blocks/links were preserved.
 
 Notes

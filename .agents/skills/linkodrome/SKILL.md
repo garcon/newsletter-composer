@@ -2,7 +2,7 @@
 name: linkodrome
 description: Compose the RSoW Linkodrom or BBtn Linkodrome section from Obsidian inbox notes, verify linked sources and authors, prepare an editorial checklist, and later convert accepted items into the final newsletter format.
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:31
+modified: 2026-12-27T16:41
 ---
 
 # Newsletter Linkodrome
@@ -141,4 +141,4 @@ Final item example:
 
 ## Style Reference
 
-Use `reference/linkodrome-examples.md` for compact examples extracted from `resources/examples/rsow/` and `resources/examples/bbtn/`. Treat `resources/examples/` as the canonical source if more examples are needed.
+Use `reference/linkodrome-examples.md` for compact examples extracted from `.agents/resources/examples/rsow/` and `.agents/resources/examples/bbtn/`. Treat `.agents/resources/examples/` as the canonical source if more examples are needed.

@@ -1,6 +1,10 @@
+---
+created: 2026-12-27T16:30
+modified: 2026-12-27T16:41
+---
 # RSoW Designérský Tip Examples
 
-These examples were extracted from `resources/examples/rsow/` to keep the `02-design-tip` skill self-contained. The canonical source remains `resources/examples/`.
+These examples were extracted from `.agents/resources/examples/rsow/` to keep the `design-tip` skill self-contained. The canonical source remains `.agents/resources/examples/`.
 
 ## RSoW 105
 
