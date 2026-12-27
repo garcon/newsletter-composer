@@ -1,5 +1,7 @@
 ---
 description: Maintenance of AI instructions, skills and MCP configuration in this vault.
+created: 2026-12-27T16:33
+modified: 2026-12-27T16:33
 ---
 
 # Správa nastavení AI agentů

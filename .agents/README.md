@@ -1,3 +1,7 @@
+---
+created: 2026-12-27T16:30
+modified: 2026-12-27T16:33
+---
 # Newsletter Composer
 
 AI setup of the Newsletter vault: skills for composing Better Button and Řekni si o web.
