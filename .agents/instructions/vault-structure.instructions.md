@@ -1,6 +1,6 @@
 ---
 created: 2026-12-27T16:30
-modified: 2026-12-27T17:55
+modified: 2026-12-27T18:19
 ---
 # Vault Structure
 
@@ -57,7 +57,7 @@ Files may also be stored directly in `00 Inbox`. If a directly stored file has n
 
 #### Templates
 
-- Issue templates normally come from `99 Service/Templates/`.
-- RSoW template: `99 Service/Templates/RSoW Template.md`.
-- BBtn template: `99 Service/Templates/BBtn Template.md`.
+- Issue templates normally come from `99-service/templates/`.
+- RSoW template: `99-service/templates/rsow-template.md`.
+- BBtn template: `99-service/templates/bbtn-template.md`.
 - If a vault template is missing, use the bundled templates in `../resources/templates/`.

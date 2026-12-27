@@ -1,6 +1,6 @@
 ---
 created: 2026-12-27T16:30
-modified: 2026-12-27T17:55
+modified: 2026-12-27T18:19
 ---
 # Section Map
 
@@ -30,6 +30,6 @@ Sections follow in this order: `Mikro-intro`, news in brief, essay, linkodrome, 
 | 04 | Closing note | `Co děláme my / Co děláte vy` | `What we do / What you do` | `{{Co děláme my / Co děláte vy}}` | `{{What we do / What you do}}` | `anniversary` | `07 Anniversary` |
 | 05 | Events | `Kde se potkáme` | `Come and meet us` | `{{Kde se potkáme}}` | `{{Come and meet us}}` | `events` | `06 Events` |
 
-`Opinion` is only the internal name of the essay; never write it as a heading in an issue. `Perex`, `Mikro-intro` and `Servis` / `Service` are template-level blocks without a skill.
+`Opinion` is only the internal name of the essay; never write it as a heading in an issue. `Perex`, `Mikro-intro` and `Servis` / `Service` are template-level blocks without a skill. The RSoW template ends with a fixed sign-off after `Servis`, separated by `---`; never drop or duplicate it. The editor may adapt its wording for an issue.
 
 Folder notes use the folder name with a leading underscore, for example `_04 Linkodrome.md`.

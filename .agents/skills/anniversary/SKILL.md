@@ -95,6 +95,7 @@ approved: waiting
 - For RSoW, use Czech naturally and keep the tone warm but direct.
 - For BBtn, write in English with the European framing explicit and the Prague signature visible.
 - Do not use bullets.
+- For RSoW, do not write the sign-off (“A to je … všechno”, the greeting and the names), even though the reference examples contain it; the issue template already ends with it.
 
 ## Updating Existing Working Output
 
