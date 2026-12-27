@@ -1,20 +1,8 @@
 {
-  "name": "newsletter-composer",
+  "name": "nl",
   "description": "Compose and manage the RSoW and Better Button newsletters from Obsidian notes.",
   "version": "0.0.1",
-  "author": {
-    "name": "Martin Kopta",
-    "email": "martin.kopta+newsletter-composer@garcon.cz"
-  },
-  "homepage": "https://github.com/garcon/newsletter-composer",
+  "author": { "name": "Martin Kopta", "email": "martin.kopta+newsletter-composer@garcon.cz" },
   "repository": "https://github.com/garcon/newsletter-composer",
-  "license": "CC0-1.0",
-  "keywords": [
-    "newsletter",
-    "obsidian",
-    "curation",
-    "writing",
-    "rsow",
-    "better-button"
-  ]
+  "license": "CC0-1.0"
 }

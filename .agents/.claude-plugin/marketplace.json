@@ -1,0 +1,7 @@
+{
+  "name": "newsletter-local",
+  "owner": { "name": "Martin Kopta" },
+  "plugins": [
+    { "name": "nl", "source": "./", "description": "Newsletter Composer skills from the vault's .agents." }
+  ]
+}

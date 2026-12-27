@@ -1,0 +1,20 @@
+# Allowlist: only AI agent setup is versioned.
+/*
+!/.gitignore
+!/.gitattributes
+!/AGENTS.md
+!/README.md
+!/.agents/
+!/.claude/
+/.claude/*
+!/.claude/skills/
+!/.claude/agents/
+!/.claude/rules/
+
+# Generated or private, even inside allowed folders
+/.agents/mcp_config.json
+*.env
+secrets.*
+*.local.json
+*.tmp
+logs/

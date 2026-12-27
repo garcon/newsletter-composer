@@ -1,0 +1,8 @@
+{
+  "$comment": "Project MCP servers of the Newsletter vault. No secrets here. Paths are relative to the vault root. Apply with: node .agents/run/sync-mcp.js",
+  "servers": {
+    "obsidian-newsletter": { "command": "npx", "args": ["-y", "@mauricio.wolff/mcp-obsidian@latest", "."] },
+    "playwright": { "command": "npx", "args": ["-y", "@playwright/mcp@latest"] },
+    "chrome-devtools": { "command": "npx", "args": ["-y", "chrome-devtools-mcp@latest"] }
+  }
+}
