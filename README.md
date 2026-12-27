@@ -9,6 +9,37 @@ An Obsidian vault for composing two newsletters from collected notes:
 - **Řekni si o web** (`rsow`), in Czech,
 - **Better Button** (`bbtn`), in British English.
 
+## Vault at a glance
+
+```dataviewjs
+const visible = item => item.path !== "/" &&
+  !item.path.split("/").some(part => part.startsWith("."));
+const items = app.vault.getAllLoadedFiles().filter(visible);
+const count = list => {
+  const files = list.filter(item => !item.children);
+  return [
+    files.filter(file => file.extension === "md").length,
+    list.length - files.length,
+    files.length,
+  ];
+};
+const top = app.vault.getRoot().children
+  .filter(item => item.children && visible(item))
+  .sort((a, b) => a.name.localeCompare(b.name));
+dv.table(
+  ["Folder", "Notes", "Folders", "Files"],
+  [
+    ...top.map(folder => [
+      folder.name,
+      ...count(items.filter(item => item.path.startsWith(folder.path + "/"))),
+    ]),
+    ["**Whole vault**", ...count(items)],
+  ]
+);
+```
+
+*Obsidian with the Dataview plugin renders the table; elsewhere you see its source. “Files” includes notes, “Folders” counts subfolders at any depth, and hidden folders such as `.agents/` are not counted.*
+
 The repository holds only the AI assistant setup of the vault. Notes, drafts, published issues and Obsidian settings are not versioned; they are synchronised between devices by OneDrive or Remotely Save.
 
 ## What is where
