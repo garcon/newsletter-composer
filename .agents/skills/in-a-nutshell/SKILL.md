@@ -2,7 +2,7 @@
 name: in-a-nutshell
 description: Compose the RSoW Signály a šumy or BBtn Signals and noise section from Obsidian inbox notes, verify linked sources, prepare an editorial checklist, and later convert accepted items into the final newsletter format.
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:41
+modified: 2026-12-27T16:52
 ---
 
 # Newsletter Signály a šumy

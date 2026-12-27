@@ -2,7 +2,7 @@
 name: events
 description: Compose the RSoW Kde se potkáme or BBtn Where we'll meet paragraph by selecting relevant events from the site event overview for the seven days starting on the newsletter publication date, then insert it only after editor approval.
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:41
+modified: 2026-12-27T16:52
 ---
 
 # Newsletter Events

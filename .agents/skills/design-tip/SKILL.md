@@ -2,7 +2,7 @@
 name: design-tip
 description: Compose the RSoW Designérský tip or BBtn Designer’s Tip section from one text input and one image input, prepare a working section for human editing, and later copy the accepted section into the final newsletter issue.
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:41
+modified: 2026-12-27T16:52
 ---
 
 # Newsletter Design Tip

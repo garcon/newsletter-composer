@@ -2,7 +2,7 @@
 name: linkodrome
 description: Compose the RSoW Linkodrom or BBtn Linkodrome section from Obsidian inbox notes, verify linked sources and authors, prepare an editorial checklist, and later convert accepted items into the final newsletter format.
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:41
+modified: 2026-12-27T16:52
 ---
 
 # Newsletter Linkodrome

@@ -2,7 +2,7 @@
 name: anniversary
 description: Compose the RSoW or BBtn closing community and signature paragraph that ends the newsletter after the main sections.
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:41
+modified: 2026-12-27T16:52
 ---
 
 # Newsletter Closing Note

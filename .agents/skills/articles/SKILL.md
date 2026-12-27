@@ -2,7 +2,7 @@
 name: articles
 description: Compose the RSoW Vyšlo na ŘSoW or BBtn Published on BBtn section by listing articles published on the relevant site since the previous newsletter and summarizing them in the Linkodrom/Linkodrome style without inline headings or author mentions.
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:41
+modified: 2026-12-27T16:52
 ---
 
 # Newsletter Articles
