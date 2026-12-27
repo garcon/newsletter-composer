@@ -1,6 +1,6 @@
 ---
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:52
+modified: 2026-12-27T17:55
 ---
 # Vault Structure
 
@@ -29,10 +29,8 @@ Use this shared structure for every newsletter skill that reads inbox material, 
 #### Inbox Folders
 
 - `01 In a Nutshell`
-- `02 Designer’s Tip`
 - `03 Opinion`
 - `04 Linkodrome`
-- `05 Articles`
 - `06 Events`
 - `07 Anniversary`
 

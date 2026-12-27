@@ -2,7 +2,7 @@
 name: finalize-issue
 description: Assemble a RSoW or BBtn issue by replacing template placeholders with prepared section outputs, using only approved front-matter sections, checked checklist items, and the new template-level intro and service blocks.
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:31
+modified: 2026-12-27T17:55
 ---
 
 # Newsletter Finalize Issue
@@ -37,7 +37,6 @@ For checklist sections:
 
 - `01 In a Nutshell`
 - `04 Linkodrome`
-- `05 Articles`
 
 Use only checked `- [x]` items. Remove task list markers before insertion. Preserve links, emphasis, images, paragraphs, and editor wording. Do not insert unchecked items.
 
@@ -57,12 +56,6 @@ For template-level blocks:
 
 Leave these blocks to the issue template or human editing. Do not replace them unless the issue template explicitly stores them as placeholders.
 
-For legacy optional blocks:
-
-- `02 Designer’s Tip`
-
-Insert the edited section folder note body as-is, unless the skill-specific instructions say otherwise.
-
 ## Placeholder Handling
 
 - Replace only known placeholders from `../../instructions/section-map.instructions.md`.
@@ -74,8 +67,8 @@ Insert the edited section folder note body as-is, unless the skill-specific inst
 ## Output Shape
 
 - Keep section headings that are part of section outputs.
-- Keep checklist-derived Signály a šumy and Linkodrome items as paragraphs or line-based bullets as defined by their skills.
-- Keep Kde se potkáme and What we do / What you do as their own section blocks.
+- Keep checklist-derived Telegraficky / In a nutshell and Linkodrome items as paragraphs or line-based bullets as defined by their skills.
+- Keep the closing note (Co děláme my / What we do) and the events (Kde se potkáme / Come and meet us) as their own section blocks, in the order of the section map.
 - Keep the service footer intact.
 
 ## Verification

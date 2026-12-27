@@ -21,15 +21,15 @@ append: {{Email footer}}
 
 {{lede}}
 
-{{Opinion}}
+{{In a nutshell}}
 
-{{Signals and noise}}
+{{Opinion}}
 
 {{Linkodrome}}
 
-{{Where we'll meet}}
-
 {{What we do / What you do}}
+
+{{Come and meet us}}
 
 ## Service
 

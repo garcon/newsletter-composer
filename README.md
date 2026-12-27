@@ -1,6 +1,6 @@
 ---
 created: 2026-09-01T10:11
-modified: 2026-12-27T17:00
+modified: 2026-12-27T17:55
 ---
 # Newsletter
 
@@ -70,16 +70,27 @@ The repository holds only the AI assistant setup of the vault. Notes, drafts, pu
 | `linkodrome` | “Linkodrome” / “Linkodrom” |
 | `events` | Upcoming events |
 | `anniversary` | Closing note |
-| `design-tip`, `articles` | Optional sections |
 | `finalize-issue` | Assembling approved sections into an issue |
 | `nutshell` | Unfinished, to be merged into `in-a-nutshell` |
+
+### Issue layout
+
+| Order | Řekni si o web | Better Button |
+| --- | --- | --- |
+| 1 | Mikro-intro | Mikro-intro |
+| 2 | Telegraficky | In a nutshell |
+| 3 | Essay with its own title | Essay with its own title |
+| 4 | Linkodrom | Linkodrome |
+| 5 | Co děláme my / Co děláte vy | What we do / What you do |
+| 6 | Kde se potkáme | Come and meet us |
+| 7 | Servis (fixed footer) | Service (fixed footer) |
 
 ### Current limitations
 
 The skills come from an older plugin and are being rewritten one by one. Until then:
 
 - Most section skills still expect the folders `00 Inbox`, `01 BBtn` and `02 RSoW`. The current folders are listed above; assistants are told to map the old paths and to ask before creating anything.
-- `finalize-issue` expects a folder note per section and placeholders such as `{{Signály a šumy}}`, while the templates in `99-service/templates/` use `{{In a Nutshell}}`, `{{Events}}` and `{{Anniversary}}`. Check the assembled issue by hand.
+- `finalize-issue` expects a folder note per section, which the current layout does not create. Check the assembled issue by hand.
 
 ### Approval
 

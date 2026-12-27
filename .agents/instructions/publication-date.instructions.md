@@ -1,10 +1,10 @@
 ---
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:31
+modified: 2026-12-27T17:55
 ---
 # Publication Date
 
-Use this shared publication-date inference for workflows that need an expected issue date, such as Articles, Events, and Anniversary.
+Use this shared publication-date inference for workflows that need an expected issue date, such as Events and Anniversary.
 
 ## Inference Order
 

@@ -21,15 +21,15 @@ append: {{Email footer}}
 
 {{lede}}
 
-{{Opinion}}
+{{Telegraficky}}
 
-{{Signály a šumy}}
+{{Opinion}}
 
 {{Linkodrom}}
 
-{{Kde se potkáme}}
-
 {{Co děláme my / Co děláte vy}}
+
+{{Kde se potkáme}}
 
 ## Servis
 

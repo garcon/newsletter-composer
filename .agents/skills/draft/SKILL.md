@@ -1,6 +1,8 @@
 ---
 name: draft
 description: Create and update newsletter draft notes in the Newsletter Composer vault. Use when preparing a new issue draft, assembling content from `00-inbox`, or editing the working newsletter manuscript. Not for assembling approved sections into the final issue (finalize-issue).
+created: 2026-12-27T16:31
+modified: 2026-12-27T17:57
 ---
 
 # Draft
@@ -9,7 +11,7 @@ Create the working draft for a newsletter issue in the Obsidian vault.
 
 ## Workflow
 
-1. Read `AGENTS.md` in the vault root.
+1. Read `AGENTS.md` in the vault root and the issue layout in `../../instructions/section-map.instructions.md`.
 2. Determine the target issue.
    - Use the issue number from the user if it is provided.
    - If it is not provided, inspect `00-inbox` and the current newsletter notes to infer the active issue.

@@ -1,13 +1,13 @@
 ---
 name: events
-description: Compose the RSoW Kde se potkáme or BBtn Where we'll meet paragraph by selecting relevant events from the site event overview for the seven days starting on the newsletter publication date, then insert it only after editor approval.
+description: Compose the RSoW Kde se potkáme or BBtn Come and meet us paragraph by selecting relevant events from the site event overview for the seven days starting on the newsletter publication date, then insert it only after editor approval.
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:52
+modified: 2026-12-27T17:57
 ---
 
 # Newsletter Events
 
-Use this skill when the user wants to compose, update, or finalize the `Kde se potkáme` paragraph for RSoW or the `Where we'll meet` paragraph for BBtn.
+Use this skill when the user wants to compose, update, or finalize the `Kde se potkáme` paragraph for RSoW or the `Come and meet us` paragraph for BBtn.
 
 Use `../../instructions/vault-structure.instructions.md`, `../../instructions/newsletter-context.instructions.md`, `../../instructions/section-map.instructions.md`, `../../instructions/publication-date.instructions.md`, and `../../instructions/approval-workflow.instructions.md` for shared vault, language, placeholder, publication-date, and approval rules.
 
@@ -92,12 +92,12 @@ approved: waiting
 approved: waiting
 ---
 
-## Where we'll meet
+## Come and meet us
 
 {{one paragraph with selected events in English}}
 ```
 
-The `{{Kde se potkáme}}` or `{{Where we'll meet}}` placeholder represents the paragraph itself.
+The `{{Kde se potkáme}}` or `{{Come and meet us}}` placeholder represents the whole section: the heading and the paragraph.
 
 ## Paragraph Style
 
@@ -129,7 +129,7 @@ When converting the working output into the final issue newsletter:
 - Read the target section folder note.
 - Use the paragraph only when front matter contains `approved: approved`, `approved: true`, or `approved: "true"`.
 - If `approved` is missing, `waiting`, `false`, or any other value, do not insert the paragraph into the final issue.
-- Replace `{{Kde se potkáme}}` or `{{Where we'll meet}}` in the issue folder note with the approved paragraph.
+- Replace `{{Kde se potkáme}}` or `{{Come and meet us}}` in the issue folder note with the complete approved `## …` section, heading included.
 - Remove YAML front matter before inserting the paragraph.
 - Preserve links, emphasis, and editor wording.
 

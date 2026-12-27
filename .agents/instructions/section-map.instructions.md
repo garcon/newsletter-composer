@@ -1,6 +1,6 @@
 ---
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:52
+modified: 2026-12-27T17:55
 ---
 # Section Map
 
@@ -14,24 +14,22 @@ The folder names in the table below are those of the previous layout. Never crea
 | `04 Linkodrome` | `00-inbox/linkodrome/` |
 | `06 Events` | `00-inbox/events/` |
 | `07 Anniversary` | `00-inbox/whatsup/` |
-| `02 Designer’s Tip`, `05 Articles` | no folder; ask the editor |
 | `01 BBtn/bbtn-###/`, `02 RSoW/rsow-###/` | draft in `01-drafts/`, published issue in `02-archives/{bbtn,rsow}/` |
 
 Use this as the canonical mapping between inbox folders, issue section folders, headings, placeholders, and skills.
 
-The default newsletter layout now uses `Perex`, `Mikro-intro`, `Opinion`, `Signály a šumy` / `Signals and noise`, `Linkodrom` / `Linkodrome`, `Kde se potkáme` / `Where we'll meet`, and a final closing note. `Perex`, `Mikro-intro`, and `Servis` are template-level blocks, not inbox sections.
+## Issue Layout
 
-| Order | Inbox and issue folder | RSoW heading | BBtn heading | RSoW placeholder | BBtn placeholder | Skill |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | `01 In a Nutshell` | `Signály a šumy` | `Signals and noise` | `{{Signály a šumy}}` | `{{Signals and noise}}` | `in-a-nutshell` |
-| 02 | `03 Opinion` | `Opinion` | `Opinion` | `{{Opinion}}` | `{{Opinion}}` | `opinion` |
-| 03 | `04 Linkodrome` | `Linkodrom` | `Linkodrome` | `{{Linkodrom}}` | `{{Linkodrome}}` | `linkodrome` |
-| 04 | `06 Events` | `Kde se potkáme` | `Where we'll meet` | `{{Kde se potkáme}}` | `{{Where we'll meet}}` | `events` |
-| 05 | `07 Anniversary` | `Co děláme my / Co děláte vy` | `What we do / What you do` | `{{Co děláme my / Co děláte vy}}` | `{{What we do / What you do}}` | `anniversary` |
+Sections follow in this order: `Mikro-intro`, news in brief, essay, linkodrome, closing note, events, `Servis` / `Service`. English headings use sentence case.
 
-Optional legacy blocks that remain available for special editions:
+| Order | Section | RSoW heading | BBtn heading | RSoW placeholder | BBtn placeholder | Skill | Old section folder |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | News in brief | `Telegraficky` | `In a nutshell` | `{{Telegraficky}}` | `{{In a nutshell}}` | `in-a-nutshell` | `01 In a Nutshell` |
+| 02 | Essay | its own title | its own title | `{{Opinion}}` | `{{Opinion}}` | `opinion` | `03 Opinion` |
+| 03 | Linkodrome | `Linkodrom` | `Linkodrome` | `{{Linkodrom}}` | `{{Linkodrome}}` | `linkodrome` | `04 Linkodrome` |
+| 04 | Closing note | `Co děláme my / Co děláte vy` | `What we do / What you do` | `{{Co děláme my / Co děláte vy}}` | `{{What we do / What you do}}` | `anniversary` | `07 Anniversary` |
+| 05 | Events | `Kde se potkáme` | `Come and meet us` | `{{Kde se potkáme}}` | `{{Come and meet us}}` | `events` | `06 Events` |
 
-- `02 Designer’s Tip` / `Designer’s Tip` placeholder: `{{Designérský tip}}` or `{{Designer’s Tip}}`, skill `design-tip`
-- `05 Articles` / `Published on BBtn` / `Vyšlo na ŘSoW` placeholder: `{{Published on BBtn}}` or `{{Vyšlo na ŘSoW}}`, skill `articles`
+`Opinion` is only the internal name of the essay; never write it as a heading in an issue. `Perex`, `Mikro-intro` and `Servis` / `Service` are template-level blocks without a skill.
 
 Folder notes use the folder name with a leading underscore, for example `_04 Linkodrome.md`.

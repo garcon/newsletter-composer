@@ -1,6 +1,6 @@
 ---
 name: events
-description: Compose the RSoW Kde se potkáme or BBtn Where we'll meet paragraph by selecting relevant events from the site event overview for the seven days starting on the newsletter publication date, then insert it only after editor approval.
+description: Compose the RSoW Kde se potkáme or BBtn Come and meet us paragraph by selecting relevant events from the site event overview for the seven days starting on the newsletter publication date, then insert it only after editor approval.
 ---
 
 # Shared instructions

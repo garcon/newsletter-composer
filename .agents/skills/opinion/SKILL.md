@@ -2,7 +2,7 @@
 name: opinion
 description: Turn an Opinion inbox topic into researched notes, a BBtn English essay, a RSoW Czech essay, and illustration ideas, then insert approved essays into the final newsletter issue.
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:31
+modified: 2026-12-27T18:00
 ---
 
 # Newsletter Opinion
@@ -66,7 +66,7 @@ Use the switches to refine your procedures:
 
 /grammar - Correct spelling and grammatical errors as if you were a Grammarly-type program in a professional paid version.
 
-/markdown - Use markdown to format text. Put the title of the article as the first level heading. Keep intermediate headings as second-level headings, and so on. Don't add new headings if there aren't any. Add undivided spaces between words that should not be broken at the end of a line. Don't change content or structure of the text. Just the formatting.
+/markdown - Use markdown to format text. Put the title of the article as the second level heading. Keep intermediate headings as third-level headings, and so on. Don't add new headings if there aren't any. Add undivided spaces between words that should not be broken at the end of a line. Don't change content or structure of the text. Just the formatting.
 
 /draw I would like to make an illustration for the article. It doesn't have to be literal, it can be a loose metaphor, irony, sarcasm, hyperbole, a joke, or a punchline. It'll be a sketch or a pencil drawing in the style of The New Yorker. Suggest 5 situations or scenes that the cartoonist could depict.
 
@@ -89,7 +89,7 @@ Default values for switches:
 Use this text only as style reference. Analyse its voice, rhythm, composition, and typographic habits, then forget its content and do not reuse the example story.
 
 ```markdown
-# Propast realizace a propast vyhodnocení
+## Propast realizace a propast vyhodnocení
 
 > Propast realizace a vyhodnocení – Jak snadno zjistit, jak lze věc použít a co se s ní po použití stalo.
 
@@ -147,7 +147,7 @@ Use this output for BBtn. Write it to the BBtn section folder note with front ma
 approved: waiting
 ---
 
-# {{English title}}
+## {{English title}}
 
 > {{English annotation}}
 
@@ -169,7 +169,7 @@ Use this output for RSoW. Write it to the RSoW section folder note with front ma
 approved: waiting
 ---
 
-# {{Český titulek}}
+## {{Český titulek}}
 
 > {{Česká anotace}}
 

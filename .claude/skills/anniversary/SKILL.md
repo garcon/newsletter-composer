@@ -1,6 +1,6 @@
 ---
 name: anniversary
-description: Compose the RSoW or BBtn closing community and signature paragraph that ends the newsletter after the main sections.
+description: Compose the RSoW or BBtn closing community and signature section of the newsletter, placed after the linkodrome and before the events.
 ---
 
 # Shared instructions

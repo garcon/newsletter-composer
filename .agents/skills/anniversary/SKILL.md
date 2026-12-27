@@ -1,8 +1,8 @@
 ---
 name: anniversary
-description: Compose the RSoW or BBtn closing community and signature paragraph that ends the newsletter after the main sections.
+description: Compose the RSoW or BBtn closing community and signature section of the newsletter, placed after the linkodrome and before the events.
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:52
+modified: 2026-12-27T17:57
 ---
 
 # Newsletter Closing Note
@@ -34,7 +34,7 @@ Before writing output:
 3. If the inbox contains suitable closing-note source material, verify the linked source.
 4. If the inbox does not contain suitable source material, use the draft issue voice and the newsletter context to craft the final closing note.
 5. Keep the signature feature in mind for BBtn: the newsletter is written in the heart of Europe, from Prague, with a European view on websites and apps.
-6. End BBtn with a Prague invitation when the issue voice allows it.
+6. End the BBtn closing note with a Prague invitation when the issue voice allows it.
 
 If the source material cannot be interpreted, ask the human editor only when no responsible closing note can be written.
 
@@ -114,7 +114,7 @@ When converting the working output into the final issue newsletter:
 - Read the target section folder note.
 - Use the paragraph only when front matter contains `approved: approved`, `approved: true`, or `approved: "true"`.
 - If `approved` is missing, `waiting`, `false`, or any other value, do not insert the paragraph into the final issue.
-- Replace `{{Co děláme my / Co děláte vy}}` or `{{What we do / What you do}}` in the issue folder note with the approved paragraph.
+- Replace `{{Co děláme my / Co děláte vy}}` or `{{What we do / What you do}}` in the issue folder note with the complete approved `## …` section, heading included.
 - Remove YAML front matter before inserting the paragraph.
 - Preserve links, emphasis, non-breaking spaces, and editor wording.
 

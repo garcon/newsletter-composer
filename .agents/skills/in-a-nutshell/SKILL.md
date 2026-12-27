@@ -1,13 +1,13 @@
 ---
 name: in-a-nutshell
-description: Compose the RSoW Signály a šumy or BBtn Signals and noise section from Obsidian inbox notes, verify linked sources, prepare an editorial checklist, and later convert accepted items into the final newsletter format.
+description: Compose the RSoW Telegraficky or BBtn In a nutshell section from Obsidian inbox notes, verify linked sources, prepare an editorial checklist, and later convert accepted items into the final newsletter format.
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:52
+modified: 2026-12-27T17:55
 ---
 
-# Newsletter Signály a šumy
+# Newsletter Telegraficky
 
-Use this skill when the user wants to compose, update, or finalize the `Signály a šumy` section for RSoW or the `Signals and noise` section for BBtn.
+Use this skill when the user wants to compose, update, or finalize the `Telegraficky` section for RSoW or the `In a nutshell` section for BBtn.
 
 Use `../../instructions/vault-structure.instructions.md`, `../../instructions/newsletter-context.instructions.md`, and `../../instructions/section-map.instructions.md` for shared vault, language, placeholder, and folder rules.
 
@@ -88,7 +88,7 @@ Use a checked Markdown task list. Items are checked by default. The human editor
 ### RSoW Working Output
 
 ```markdown
-## Signály a šumy
+## Telegraficky
 
 - [x] {{shrnutí s odkazy}}
 - [x] {{shrnutí s odkazy}}
@@ -98,7 +98,7 @@ Use a checked Markdown task list. Items are checked by default. The human editor
 ### BBtn Working Output
 
 ```markdown
-## Signals and noise
+## In a nutshell
 
 - [x] {{summary with links}}
 - [x] {{summary with links}}

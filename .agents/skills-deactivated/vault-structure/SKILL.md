@@ -2,7 +2,7 @@
 name: vault-structure
 description: Check, initialize, or repair the expected Obsidian vault structure for the RSoW and Better Button newsletter workflow, including top-level folders, inbox section folders, service template folders, and non-destructive folder notes.
 created: 2026-12-27T16:30
-modified: 2026-12-27T16:41
+modified: 2026-12-27T18:00
 ---
 
 # Newsletter Vault Structure
@@ -46,10 +46,8 @@ Inbox folders:
 
 ```text
 00 Inbox/01 In a Nutshell
-00 Inbox/02 Designer’s Tip
 00 Inbox/03 Opinion
 00 Inbox/04 Linkodrome
-00 Inbox/05 Articles
 00 Inbox/06 Events
 00 Inbox/07 Anniversary
 ```

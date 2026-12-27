@@ -1,6 +1,6 @@
 ---
 created: 2026-09-23T19:20
-modified: 2026-12-27T16:52
+modified: 2026-12-27T18:00
 ---
 # Newsletter vault
 
@@ -13,9 +13,9 @@ Vault for composing two newsletters from notes: Better Button (`bbtn`, British E
 | `00-inbox/uncategorized` | Bookmarks and images without category |
 | `00-inbox/nutshell` | “In a nutshell” (bbtn), “Telegraficky” (rsow) |
 | `00-inbox/opinion` | Topics for the personal op-ed |
-| `00-inbox/linkodrome` | “Linkodrome” (bbtn), “linkodrom” (rsow) |
-| `00-inbox/whatsup` | “What we’re up to, and what about you?” (bbtn), “Co děláme my a co vy?” (rsow) |
-| `00-inbox/events` | Event section |
+| `00-inbox/linkodrome` | “Linkodrome” (bbtn), “Linkodrom” (rsow) |
+| `00-inbox/whatsup` | “What we do / What you do” (bbtn), “Co děláme my / Co děláte vy” (rsow) |
+| `00-inbox/events` | “Come and meet us” (bbtn), “Kde se potkáme” (rsow) |
 | `00-inbox/tools` | Tools |
 | `01-drafts` | Drafts of new issues |
 | `02-archives/{bbtn,rsow}` | Published issues |
@@ -34,7 +34,6 @@ Skills are in `.agents/skills/<name>/SKILL.md`. Assistants without native discov
 | [linkodrome](.agents/skills/linkodrome/SKILL.md) | Linkodrome |
 | [events](.agents/skills/events/SKILL.md) | Events |
 | [anniversary](.agents/skills/anniversary/SKILL.md) | Closing note |
-| [design-tip](.agents/skills/design-tip/SKILL.md), [articles](.agents/skills/articles/SKILL.md) | Optional sections |
 | [finalize-issue](.agents/skills/finalize-issue/SKILL.md) | Assembling approved sections |
 
 ## Instructions
